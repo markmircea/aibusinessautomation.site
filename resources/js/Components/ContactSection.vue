@@ -171,7 +171,7 @@ const handleSubmit = () => {
                         </div>
                     </div>
                     <h3 class="text-lg font-semibold text-content">Phone (SMS)</h3>
-                    <p class="mt-2 text-base text-content-muted">+1 (248) 387-9399</p>
+                    <p class="mt-2 text-base text-content-muted">+40 723 579 274</p>
                 </div>
 
                 <div class="text-center">
@@ -196,7 +196,7 @@ const handleSubmit = () => {
                         </div>
                     </div>
                     <h3 class="text-lg font-semibold text-content">Location</h3>
-                    <p class="mt-2 text-base text-content-muted">Bucharest, RO</p>
+                    <p class="mt-2 text-base text-content-muted">Cluj-Napoca, RO</p>
 
                 </div>
             </div>
