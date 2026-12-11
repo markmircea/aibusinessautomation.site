@@ -21,7 +21,11 @@ class Contact extends Model
         'company',
         'solution',
         'message',
-        'referral_code'
+        'referral_code',
+        'source_first',
+        'source_last',
+        'landing_path',
+        'referrer_host',
     ];
 
     /**
