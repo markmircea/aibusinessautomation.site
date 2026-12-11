@@ -74,6 +74,25 @@
             <div class="label">Message:</div>
             <div class="value">{{ $contact->message }}</div>
         </div>
+
+        <div class="field">
+            <div class="label">Source:</div>
+            <div class="value">{{ $contact->source_first ?: 'direct' }}@if($contact->source_last && $contact->source_last !== $contact->source_first) (latest: {{ $contact->source_last }})@endif</div>
+        </div>
+
+        @if($contact->referrer_host)
+        <div class="field">
+            <div class="label">Referrer:</div>
+            <div class="value">{{ $contact->referrer_host }}</div>
+        </div>
+        @endif
+
+        @if($contact->landing_path)
+        <div class="field">
+            <div class="label">Landing page:</div>
+            <div class="value">{{ $contact->landing_path }}</div>
+        </div>
+        @endif
     </div>
 </body>
 </html>

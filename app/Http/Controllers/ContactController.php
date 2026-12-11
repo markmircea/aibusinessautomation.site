@@ -6,6 +6,7 @@ use App\Models\Contact;
 use App\Models\Referral;
 use App\Models\User;
 use App\Mail\ContactFormSubmission;
+use App\Support\LeadSource;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Log;
@@ -35,7 +36,10 @@ class ContactController extends Controller
         if (session()->has('referral_code')) {
             $data['referral_code'] = session('referral_code');
         }
-        
+
+        // Where the lead came from (?s= tag remembered by TrackLeadSource)
+        $data = array_merge($data, LeadSource::forContact($request));
+
         // Determine the solution based on the referer URL
         $referer = $request->headers->get('referer');
         if (empty($data['solution'])) {
